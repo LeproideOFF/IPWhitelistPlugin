@@ -1,0 +1,9 @@
+{
+  "id": "ipwhitelist",
+  "name": "IPWhitelist",
+  "version": "1.0.0",
+  "description": "Restreint la connexion des joueurs a des IPs autorisees. Bannit via LiteBans toute IP non autorisee.",
+  "authors": ["YourName"],
+  "main": "fr.ipwhitelist.IPWhitelistPlugin",
+  "dependencies": []
+}

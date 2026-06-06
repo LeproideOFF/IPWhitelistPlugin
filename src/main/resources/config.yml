@@ -1,0 +1,30 @@
+# ============================================================
+# IPWhitelist - Plugin Velocity
+# ============================================================
+# Definissez pour chaque joueur la liste de ses IPs autorisees.
+# Si un joueur tente de se connecter depuis une IP non listee,
+# son IP sera bannie automatiquement via LiteBans.
+#
+# ban-duration : permanent | 30d | 7d | 1h ...
+# Joueurs non listés dans cette config : aucune restriction.
+# ============================================================
+
+players:
+  Leproide_:
+    allowed-ips:
+      - "192.168.1.10"
+      - "82.45.12.99"
+    ban-reason: "IP non autorisee pour ce compte."
+    ban-duration: "permanent"
+
+  ExempleJoueur2:
+    allowed-ips:
+      - "10.0.0.5"
+    ban-reason: "Acces refuse : IP inconnue."
+    ban-duration: "30d"
+
+# Message affiche au joueur dont la connexion est refusee (MiniMessage)
+kick-message: "<red><bold>Acces refuse !</bold></red>\n<gray>Votre IP n'est pas autorisee pour ce compte.\nContactez un administrateur si c'est une erreur.</gray>"
+
+# Activer les logs detailles dans la console
+debug: false
